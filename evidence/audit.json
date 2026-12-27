@@ -1,0 +1,1249 @@
+{
+ "version": "5.2.6 LTS",
+ "file": "Silas.blend",
+ "counts": {
+  "CAMERA": 57,
+  "LIGHT": 4,
+  "MESH": 149,
+  "boundary": 1664,
+  "tiny_faces": 0,
+  "loose": 0,
+  "source_vertices": 1057906,
+  "evaluated_faces": 5212638,
+  "source_quads": 1049975,
+  "source_faces": 1050177,
+  "CURVE": 107,
+  "paths": 6504,
+  "CURVES": 21,
+  "strands": 55710,
+  "strand_points": 1156177,
+  "EMPTY": 4
+ },
+ "mesh_extent_including_soles_excluding_hair": [
+  0.698942,
+  0.356797,
+  1.87369
+ ],
+ "z_ground": 0.0,
+ "nonfinite": [],
+ "modifiers": {
+  "SUBSURF": 149,
+  "SOLIDIFY": 44,
+  "SMOOTH": 2
+ },
+ "constraints": {
+  "DAMPED_TRACK": 2
+ },
+ "materials": 30,
+ "actions": 0,
+ "external": [],
+ "missing": [],
+ "libraries": 0,
+ "task": [
+  "Envelope • chest",
+  "Lockstitch • chest",
+  "Bound edge • chest",
+  "Welt • chest",
+  "Pointed flap",
+  "Flap stitch",
+  "Pocket snap",
+  "Bar tack 0",
+  "Bar tack 1"
+ ],
+ "task_visible": true,
+ "camera": "Hero",
+ "scope": "Evaluated MESH objects excluding studio. Hair and beveled curves counted separately. Does not certify intersections, UV mapping or printability.",
+ "geometry": {
+  "Silas | Facial planes • orbital folds": {
+   "boundary": 448,
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 212426,
+   "evaluated_faces": 847818,
+   "source_quads": 211583,
+   "source_faces": 211595
+  },
+  "Globe.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 1000,
+   "evaluated_faces": 3920,
+   "source_quads": 960,
+   "source_faces": 962
+  },
+  "Limbus.R": {
+   "boundary": 224,
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 336,
+   "evaluated_faces": 1120,
+   "source_quads": 280,
+   "source_faces": 280
+  },
+  "Globe.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 1000,
+   "evaluated_faces": 3920,
+   "source_quads": 960,
+   "source_faces": 962
+  },
+  "Limbus.L": {
+   "boundary": 224,
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 336,
+   "evaluated_faces": 1120,
+   "source_quads": 280,
+   "source_faces": 280
+  },
+  "Auricle.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 23520,
+   "evaluated_faces": 93660,
+   "source_quads": 23310,
+   "source_faces": 23312
+  },
+  "Auricle.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 23520,
+   "evaluated_faces": 93660,
+   "source_quads": 23310,
+   "source_faces": 23312
+  },
+  "Sternomastoid": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 17640,
+   "evaluated_faces": 70224,
+   "source_quads": 17472,
+   "source_faces": 17474
+  },
+  "Hair | undergrowth": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 3700,
+   "evaluated_faces": 29200,
+   "source_quads": 3600,
+   "source_faces": 3600
+  },
+  "Chore coat | back and fronts": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 35043,
+   "evaluated_faces": 277904,
+   "source_quads": 34432,
+   "source_faces": 34432
+  },
+  "Oatmeal | heavy jersey": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 6336,
+   "evaluated_faces": 50304,
+   "source_quads": 6240,
+   "source_faces": 6240
+  },
+  "Rib binding": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 480,
+   "evaluated_faces": 3456,
+   "source_quads": 384,
+   "source_faces": 384
+  },
+  "Turn-down collar": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 4785,
+   "evaluated_faces": 37568,
+   "source_quads": 4608,
+   "source_faces": 4608
+  },
+  "Collar stand | inner return": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 1197,
+   "evaluated_faces": 9008,
+   "source_quads": 1056,
+   "source_faces": 1056
+  },
+  "Gathered sleeve.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 38704,
+   "evaluated_faces": 308688,
+   "source_quads": 38468,
+   "source_faces": 38468
+  },
+  "Rolled cuff.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 3024,
+   "evaluated_faces": 23616,
+   "source_quads": 2880,
+   "source_faces": 2880
+  },
+  "Gathered sleeve.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 38704,
+   "evaluated_faces": 308688,
+   "source_quads": 38468,
+   "source_faces": 38468
+  },
+  "Rolled cuff.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 3024,
+   "evaluated_faces": 23616,
+   "source_quads": 2880,
+   "source_faces": 2880
+  },
+  "Work jean.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 41208,
+   "evaluated_faces": 329120,
+   "source_quads": 41072,
+   "source_faces": 41072
+  },
+  "Work jean.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 41208,
+   "evaluated_faces": 329120,
+   "source_quads": 41072,
+   "source_faces": 41072
+  },
+  "Palm • forearm.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 253632,
+   "evaluated_faces": 1014520,
+   "source_quads": 253630,
+   "source_faces": 253630
+  },
+  "Palm • forearm.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 253636,
+   "evaluated_faces": 1014536,
+   "source_quads": 253634,
+   "source_faces": 253634
+  },
+  "Nail 0.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 225,
+   "evaluated_faces": 1680,
+   "source_quads": 196,
+   "source_faces": 196
+  },
+  "Nail 1.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 225,
+   "evaluated_faces": 1680,
+   "source_quads": 196,
+   "source_faces": 196
+  },
+  "Nail 2.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 225,
+   "evaluated_faces": 1680,
+   "source_quads": 196,
+   "source_faces": 196
+  },
+  "Nail 3.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 225,
+   "evaluated_faces": 1680,
+   "source_quads": 196,
+   "source_faces": 196
+  },
+  "Nail 4.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 225,
+   "evaluated_faces": 1680,
+   "source_quads": 196,
+   "source_faces": 196
+  },
+  "Nail 0.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 225,
+   "evaluated_faces": 1680,
+   "source_quads": 196,
+   "source_faces": 196
+  },
+  "Nail 1.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 225,
+   "evaluated_faces": 1680,
+   "source_quads": 196,
+   "source_faces": 196
+  },
+  "Nail 2.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 225,
+   "evaluated_faces": 1680,
+   "source_quads": 196,
+   "source_faces": 196
+  },
+  "Nail 3.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 225,
+   "evaluated_faces": 1680,
+   "source_quads": 196,
+   "source_faces": 196
+  },
+  "Nail 4.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 225,
+   "evaluated_faces": 1680,
+   "source_quads": 196,
+   "source_faces": 196
+  },
+  "Roughout upper.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 4880,
+   "evaluated_faces": 19360,
+   "source_quads": 4800,
+   "source_faces": 4802
+  },
+  "Stacked midsole.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 720,
+   "evaluated_faces": 2720,
+   "source_quads": 640,
+   "source_faces": 642
+  },
+  "Roughout upper.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 4880,
+   "evaluated_faces": 19360,
+   "source_quads": 4800,
+   "source_faces": 4802
+  },
+  "Stacked midsole.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 720,
+   "evaluated_faces": 2720,
+   "source_quads": 640,
+   "source_faces": 642
+  },
+  "Button stand.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 498,
+   "evaluated_faces": 3628,
+   "source_quads": 410,
+   "source_faces": 410
+  },
+  "Reversed cuff.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 5012,
+   "evaluated_faces": 39268,
+   "source_quads": 4806,
+   "source_faces": 4806
+  },
+  "Fold keeper.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 748,
+   "evaluated_faces": 5740,
+   "source_quads": 688,
+   "source_faces": 688
+  },
+  "Cuff stud.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 252,
+   "evaluated_faces": 952,
+   "source_quads": 224,
+   "source_faces": 226
+  },
+  "Shield | seat pocket.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 1776,
+   "evaluated_faces": 13868,
+   "source_quads": 1692,
+   "source_faces": 1692
+  },
+  "Button stand.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 498,
+   "evaluated_faces": 3628,
+   "source_quads": 410,
+   "source_faces": 410
+  },
+  "Copper tack 00": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 252,
+   "evaluated_faces": 952,
+   "source_quads": 224,
+   "source_faces": 226
+  },
+  "Copper tack 01": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 252,
+   "evaluated_faces": 952,
+   "source_quads": 224,
+   "source_faces": 226
+  },
+  "Copper tack 02": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 252,
+   "evaluated_faces": 952,
+   "source_quads": 224,
+   "source_faces": 226
+  },
+  "Copper tack 03": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 252,
+   "evaluated_faces": 952,
+   "source_quads": 224,
+   "source_faces": 226
+  },
+  "Copper tack 04": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 252,
+   "evaluated_faces": 952,
+   "source_quads": 224,
+   "source_faces": 226
+  },
+  "Reversed cuff.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 5012,
+   "evaluated_faces": 39268,
+   "source_quads": 4806,
+   "source_faces": 4806
+  },
+  "Fold keeper.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 748,
+   "evaluated_faces": 5740,
+   "source_quads": 688,
+   "source_faces": 688
+  },
+  "Cuff stud.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 252,
+   "evaluated_faces": 952,
+   "source_quads": 224,
+   "source_faces": 226
+  },
+  "Shield | seat pocket.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 1776,
+   "evaluated_faces": 13868,
+   "source_quads": 1692,
+   "source_faces": 1692
+  },
+  "Envelope.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 2058,
+   "evaluated_faces": 16100,
+   "source_quads": 1968,
+   "source_faces": 1968
+  },
+  "Envelope.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 2058,
+   "evaluated_faces": 16100,
+   "source_quads": 1968,
+   "source_faces": 1968
+  },
+  "Envelope • chest": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 2058,
+   "evaluated_faces": 16100,
+   "source_quads": 1968,
+   "source_faces": 1968
+  },
+  "Pointed flap": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 629,
+   "evaluated_faces": 4816,
+   "source_quads": 576,
+   "source_faces": 576
+  },
+  "Pocket snap": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 252,
+   "evaluated_faces": 952,
+   "source_quads": 224,
+   "source_faces": 226
+  },
+  "Bar tack 0": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 252,
+   "evaluated_faces": 952,
+   "source_quads": 224,
+   "source_faces": 226
+  },
+  "Bar tack 1": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 252,
+   "evaluated_faces": 952,
+   "source_quads": 224,
+   "source_faces": 226
+  },
+  "Quarter.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 2541,
+   "evaluated_faces": 19888,
+   "source_quads": 2432,
+   "source_faces": 2432
+  },
+  "Heel counter.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 675,
+   "evaluated_faces": 5160,
+   "source_quads": 616,
+   "source_faces": 616
+  },
+  "Backstay.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 190,
+   "evaluated_faces": 1404,
+   "source_quads": 162,
+   "source_faces": 162
+  },
+  "Toe cap.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 1075,
+   "evaluated_faces": 8328,
+   "source_quads": 1008,
+   "source_faces": 1008
+  },
+  "Tread base0.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-0-0.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-0-1.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-0-2.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-1-0.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-1-1.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-1-2.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-2-0.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-2-1.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-2-2.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-3-0.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-3-1.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-3-2.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-4-0.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-4-1.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-4-2.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-5-0.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-5-1.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-5-2.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-6-0.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-6-1.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-6-2.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-7-0.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-7-1.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-7-2.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread base1.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 1-0-0.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 1-0-1.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 1-0-2.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 1-1-0.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 1-1-1.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 1-1-2.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 1-2-0.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 1-2-1.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 1-2-2.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 1-3-0.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 1-3-1.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 1-3-2.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Quarter.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 2541,
+   "evaluated_faces": 19888,
+   "source_quads": 2432,
+   "source_faces": 2432
+  },
+  "Heel counter.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 675,
+   "evaluated_faces": 5160,
+   "source_quads": 616,
+   "source_faces": 616
+  },
+  "Backstay.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 190,
+   "evaluated_faces": 1404,
+   "source_quads": 162,
+   "source_faces": 162
+  },
+  "Toe cap.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 1075,
+   "evaluated_faces": 8328,
+   "source_quads": 1008,
+   "source_faces": 1008
+  },
+  "Tread base0.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-0-0.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-0-1.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-0-2.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-1-0.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-1-1.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-1-2.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-2-0.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-2-1.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-2-2.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-3-0.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-3-1.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-3-2.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-4-0.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-4-1.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-4-2.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-5-0.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-5-1.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-5-2.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-6-0.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-6-1.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-6-2.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-7-0.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-7-1.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 0-7-2.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread base1.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 1-0-0.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 1-0-1.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 1-0-2.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 1-1-0.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 1-1-1.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 1-1-2.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 1-2-0.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 1-2-1.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 1-2-2.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 1-3-0.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 1-3-1.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Tread 1-3-2.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 64,
+   "evaluated_faces": 224,
+   "source_quads": 48,
+   "source_faces": 50
+  },
+  "Pupil.L": {
+   "boundary": 192,
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 192,
+   "evaluated_faces": 576,
+   "source_quads": 144,
+   "source_faces": 144
+  },
+  "Limbal ring.L": {
+   "boundary": 192,
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 144,
+   "evaluated_faces": 384,
+   "source_quads": 96,
+   "source_faces": 96
+  },
+  "Pupil.R": {
+   "boundary": 192,
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 192,
+   "evaluated_faces": 576,
+   "source_quads": 144,
+   "source_faces": 144
+  },
+  "Limbal ring.R": {
+   "boundary": 192,
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 144,
+   "evaluated_faces": 384,
+   "source_quads": 96,
+   "source_faces": 96
+  },
+  "Caruncle.L": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 54,
+   "evaluated_faces": 372,
+   "source_quads": 40,
+   "source_faces": 40
+  },
+  "Caruncle.R": {
+   "tiny_faces": 0,
+   "loose": 0,
+   "source_vertices": 54,
+   "evaluated_faces": 372,
+   "source_quads": 40,
+   "source_faces": 40
+  }
+ }
+}

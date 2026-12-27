@@ -1,0 +1,438 @@
+{
+  "fit": {
+    "units": "mm",
+    "method": "Coincident cap and body loops compared on the editable panels, and after subdivision with inward thickness temporarily disabled. Boot intersections count evaluated polygon pairs, including the turned hem and the sewn leather parts.",
+    "neck": {
+      "Turn-down collar": {
+        "skin_pairs": 0
+      },
+      "Collar stand | inner return": {
+        "skin_pairs": 0
+      },
+      "Chore coat | back and fronts": {
+        "skin_pairs": 0
+      },
+      "Button stand.L": {
+        "skin_pairs": 0
+      },
+      "Button stand.R": {
+        "skin_pairs": 0
+      }
+    },
+    ".L": {
+      "cap_loop_vertices": 236,
+      "cap_max_gap_mm": 0.0,
+      "sewn_length_mm": 554.243,
+      "Roughout upper_through_hem_pairs": 0,
+      "Quarter_through_hem_pairs": 0,
+      "Backstay_through_hem_pairs": 0,
+      "Cross laces_through_hem_pairs": 0,
+      "Grommet 0 1_through_hem_pairs": 0,
+      "Grommet 0 -1_through_hem_pairs": 0,
+      "Grommet 1 1_through_hem_pairs": 0,
+      "Grommet 1 -1_through_hem_pairs": 0,
+      "front_above_floor_mm": 143.89,
+      "back_above_floor_mm": 125.73,
+      "hem_drop_mm": 18.16,
+      "subdiv_boundary_samples": [
+        472,
+        472
+      ],
+      "subdiv_max_gap_mm": 0.0,
+      "arm_body_pairs_outside_cap": 0
+    },
+    ".R": {
+      "cap_loop_vertices": 236,
+      "cap_max_gap_mm": 0.0,
+      "sewn_length_mm": 568.869,
+      "Roughout upper_through_hem_pairs": 0,
+      "Quarter_through_hem_pairs": 0,
+      "Backstay_through_hem_pairs": 0,
+      "Cross laces_through_hem_pairs": 0,
+      "Grommet 0 1_through_hem_pairs": 0,
+      "Grommet 0 -1_through_hem_pairs": 0,
+      "Grommet 1 1_through_hem_pairs": 0,
+      "Grommet 1 -1_through_hem_pairs": 0,
+      "front_above_floor_mm": 146.18,
+      "back_above_floor_mm": 128.03,
+      "hem_drop_mm": 18.15,
+      "subdiv_boundary_samples": [
+        472,
+        472
+      ],
+      "subdiv_max_gap_mm": 0.0,
+      "arm_body_pairs_outside_cap": 0
+    }
+  },
+  "panel_audit": {
+    "source": {
+      "Turn-down collar": {
+        "nonadjacent_intersections": 0,
+        "inconsistent_edges": 0
+      },
+      "Chore coat | back and fronts": {
+        "nonadjacent_intersections": 0,
+        "inconsistent_edges": 0
+      },
+      "Collar stand | inner return": {
+        "nonadjacent_intersections": 0,
+        "inconsistent_edges": 0
+      },
+      "Reversed cuff.L": {
+        "nonadjacent_intersections": 0,
+        "inconsistent_edges": 0
+      },
+      "Rolled cuff.L": {
+        "nonadjacent_intersections": 0,
+        "inconsistent_edges": 0
+      },
+      "Fold keeper.L": {
+        "nonadjacent_intersections": 0,
+        "inconsistent_edges": 0
+      },
+      "Gathered sleeve.L": {
+        "nonadjacent_intersections": 0,
+        "inconsistent_edges": 0
+      },
+      "Work jean.L": {
+        "nonadjacent_intersections": 0,
+        "inconsistent_edges": 0
+      },
+      "Reversed cuff.R": {
+        "nonadjacent_intersections": 0,
+        "inconsistent_edges": 0
+      },
+      "Rolled cuff.R": {
+        "nonadjacent_intersections": 0,
+        "inconsistent_edges": 0
+      },
+      "Fold keeper.R": {
+        "nonadjacent_intersections": 0,
+        "inconsistent_edges": 0
+      },
+      "Gathered sleeve.R": {
+        "nonadjacent_intersections": 0,
+        "inconsistent_edges": 0
+      },
+      "Work jean.R": {
+        "nonadjacent_intersections": 0,
+        "inconsistent_edges": 0
+      }
+    },
+    "evaluated_forearm_contact": {
+      "Reversed cuff.L": 0,
+      "Rolled cuff.L": 0,
+      "Fold keeper.L": 0,
+      "Gathered sleeve.L": 0,
+      "Reversed cuff.R": 0,
+      "Rolled cuff.R": 0,
+      "Fold keeper.R": 0,
+      "Gathered sleeve.R": 0
+    }
+  },
+  "stitch_contact": {
+    "summary": {
+      "splines": 4630,
+      "samples": 292860,
+      "endpoints_clear_gt_002mm": 0,
+      "loose_splines": 0,
+      "samples_clear_gt_002mm": 0,
+      "max_air_mm": 0
+    },
+    "dash_tips": {
+      "tested": 8752,
+      "at_or_above_outward_surface": 0,
+      "max_signed_mm": -0.12409
+    }
+  },
+  "gaze_constraint": {
+    "start": [
+      [
+        -0.01658150553703308,
+        -0.9998626112937927,
+        0.0
+      ],
+      [
+        0.01658150553703308,
+        -0.9998626112937927,
+        0.0
+      ]
+    ],
+    "turned": [
+      [
+        -0.26850971579551697,
+        -0.9632769823074341,
+        0.0
+      ],
+      [
+        -0.23849208652973175,
+        -0.9711443781852722,
+        0.0
+      ]
+    ],
+    "return": [
+      [
+        -0.01658150553703308,
+        -0.9998626112937927,
+        0.0
+      ],
+      [
+        0.01658150553703308,
+        -0.9998626112937927,
+        0.0
+      ]
+    ],
+    "degrees": [
+      14.625513098052275,
+      14.74764712569586
+    ],
+    "return_error": 0.0
+  },
+  "ear_geometry": {
+    ".L": {
+      "groups": [
+        "Helix",
+        "Antihelix",
+        "Concha",
+        "Tragus and notch",
+        "Lobule"
+      ],
+      "source": {
+        "vertices": 23520,
+        "extent_mm": [
+          29.312,
+          38.588,
+          59.673
+        ],
+        "volume_cm3": 12.7484,
+        "boundary_or_nonmanifold_edges": 0,
+        "winding_errors": 0,
+        "nonadjacent_overlaps": 0
+      },
+      "subdivision": {
+        "vertices": 93662,
+        "extent_mm": [
+          29.179,
+          38.519,
+          59.592
+        ],
+        "volume_cm3": 12.7145,
+        "boundary_or_nonmanifold_edges": 0,
+        "winding_errors": 0,
+        "nonadjacent_overlaps": 0
+      }
+    },
+    ".R": {
+      "groups": [
+        "Helix",
+        "Antihelix",
+        "Concha",
+        "Tragus and notch",
+        "Lobule"
+      ],
+      "source": {
+        "vertices": 23520,
+        "extent_mm": [
+          29.256,
+          38.515,
+          59.673
+        ],
+        "volume_cm3": 12.7247,
+        "boundary_or_nonmanifold_edges": 0,
+        "winding_errors": 0,
+        "nonadjacent_overlaps": 0
+      },
+      "subdivision": {
+        "vertices": 93662,
+        "extent_mm": [
+          29.123,
+          38.446,
+          59.592
+        ],
+        "volume_cm3": 12.6906,
+        "boundary_or_nonmanifold_edges": 0,
+        "winding_errors": 0,
+        "nonadjacent_overlaps": 0
+      }
+    }
+  },
+  "hand_topology": {
+    ".R": {
+      "whole_mesh_island_sizes": [
+        253636
+      ],
+      "vertices_below_sections": {
+        "517": [
+          4035,
+          6358,
+          10291,
+          10721,
+          12216
+        ],
+        "519": [
+          3271,
+          5693,
+          9637,
+          10099,
+          11580
+        ],
+        "521": [
+          2507,
+          4981,
+          8973,
+          9439,
+          10924
+        ],
+        "523": [
+          1759,
+          4255,
+          8236,
+          8726,
+          10147
+        ],
+        "525": [
+          1015,
+          3510,
+          7466,
+          8080,
+          9462
+        ]
+      },
+      "separate_nails": [
+        "Nail 0.R",
+        "Nail 1.R",
+        "Nail 2.R",
+        "Nail 3.R",
+        "Nail 4.R"
+      ],
+      "vertex_colors": [
+        "Complexion"
+      ],
+      "modifiers": [
+        "SMOOTH",
+        "SUBSURF"
+      ]
+    },
+    ".L": {
+      "whole_mesh_island_sizes": [
+        253632
+      ],
+      "vertices_below_sections": {
+        "517": [
+          4032,
+          6358,
+          10289,
+          10719,
+          12216
+        ],
+        "519": [
+          3268,
+          5693,
+          9635,
+          10097,
+          11580
+        ],
+        "521": [
+          2504,
+          4980,
+          8969,
+          9442,
+          10924
+        ],
+        "523": [
+          1758,
+          4254,
+          8234,
+          8724,
+          10147
+        ],
+        "525": [
+          1014,
+          3510,
+          7464,
+          8078,
+          9462
+        ]
+      },
+      "separate_nails": [
+        "Nail 0.L",
+        "Nail 1.L",
+        "Nail 2.L",
+        "Nail 3.L",
+        "Nail 4.L"
+      ],
+      "vertex_colors": [
+        "Complexion"
+      ],
+      "modifiers": [
+        "SMOOTH",
+        "SUBSURF"
+      ]
+    }
+  },
+  "silhouette_reference_check": {
+    "Front": {
+      "iou": 0.94396,
+      "width_delta_div_frame": [
+        0.0163,
+        0.0081,
+        0.0044,
+        0.0072,
+        -0.0015,
+        -0.0026,
+        0.0158,
+        0.013,
+        0.0102,
+        -0.0004
+      ],
+      "bounds": [
+        30,
+        11,
+        380,
+        959
+      ]
+    },
+    "Side": {
+      "iou": 0.93066,
+      "width_delta_div_frame": [
+        0.0165,
+        0.0114,
+        0.0012,
+        0.0,
+        -0.0028,
+        0.002,
+        -0.0189,
+        0.0015,
+        0.0085,
+        -0.0136
+      ],
+      "bounds": [
+        110,
+        11,
+        291,
+        959
+      ]
+    },
+    "Back": {
+      "iou": 0.94355,
+      "width_delta_div_frame": [
+        0.0088,
+        -0.0064,
+        -0.01,
+        0.0083,
+        0.0114,
+        0.0095,
+        0.0027,
+        -0.0034,
+        -0.0076,
+        -0.0176
+      ],
+      "bounds": [
+        30,
+        11,
+        380,
+        959
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "render_size": [
+    840,
+    824
+  ],
+  "roi_xyxy": [
+    422,
+    248,
+    609,
+    430
+  ],
+  "threshold_8bit": 15,
+  "pixels_above_threshold_in_roi": 2181,
+  "pixels_above_threshold_outside_roi": 0,
+  "mean_delta_in_roi": 5.617,
+  "mean_delta_all": 0.295,
+  "pass": true
+}
